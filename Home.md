@@ -1,1 +1,2 @@
-Welcome to the intellij-postfix-templates wiki!
+This wiki explains the different web template files that can be selected/activated through the plugin:
+* [[Java Postfix Web Templates]]
