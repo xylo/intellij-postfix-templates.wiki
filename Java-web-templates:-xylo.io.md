@@ -15,3 +15,6 @@ Templates for different types of resources:
 
 Debug templates:
 * `.soutv` - print variable to System.out
+
+Templates for system calls:
+* `.run` - run command (`String`) as system command
