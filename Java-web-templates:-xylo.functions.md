@@ -1,0 +1,1 @@
+This file contains an `.apply` template which allows you to call any kind of functions (e.g. `Supplier`, `Consumer`, `Predicate`, `Runnable`, ...) via `.apply`.
