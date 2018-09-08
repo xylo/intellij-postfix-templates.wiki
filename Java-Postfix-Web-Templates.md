@@ -1,4 +1,4 @@
-The plugin comes with the following web templates:
+The plugin comes with the following web template files:
 * [[xylo.LazySeq|java.xylo.LazySeq]]
 * [[xylo.numbers|java.xylo.numbers]]:
   * `.toByte`, `.toShort`, `.toChar`, `.toInt`, `.toLong`, `.toFloat`, `.toDouble`, `.format` - convert strings and numbers
