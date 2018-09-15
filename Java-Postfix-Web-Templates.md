@@ -1,4 +1,5 @@
 The plugin comes with the following web template files:
+* [[xylo.LazySeq|Java web templates: xylo.commons-lang]]
 * [[xylo.LazySeq|Java web templates: xylo.LazySeq]]
 * [[xylo.numbers|Java web templates: xylo.numbers]]
 * [[xylo.functions|Java web templates: xylo.functions]]
