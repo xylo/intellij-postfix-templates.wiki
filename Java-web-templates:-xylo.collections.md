@@ -20,6 +20,8 @@ This file contains templates for different collection types, such as `List`, `Se
 * `.drop` - skip a certain number of elements from a stream
 * `.size` - get the length or an array
 * `.get` - get an element of an array by index
+* `.first`, `.head` - get first element of a list, or an array
+* `.head` - get last element of a list, or an array
 * `.forEach` - iterate over arrays, and optionals
 * `.isEmpty` - null-safe isEmpty check for collections, maps and strings
 * `.isNotEmpty` - null-safe isNotEmpty check for collections, maps and strings
