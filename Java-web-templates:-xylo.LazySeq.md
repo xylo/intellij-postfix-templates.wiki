@@ -6,3 +6,4 @@ Shortcut templates:
 
 LazySeq templates:
 * `.fold` - reduce the elements of LazySeq by using a neutral element (similar to Scala fold)
+* `.first` - get first element
