@@ -11,3 +11,6 @@ To add support for a new language you have to do the following steps:
 
 		<codeInsight.template.postfixTemplateProvider language="$language"
 		                                              implementationClass="de.endrullis.idea.postfixtemplates.languages.$languageId.${language}PostfixTemplateProvider"/>
+* Start the plugin and test if it works by opening any $language file and pressing *Shift+Alt+P*.  If you are offered to create a new template file, the file type detection works.
+* Go back to a $language file and try to apply the `.example` template on any expression.  If it works all basic steps are done and you have an untyped postfix template support for $language.
+* You can now try to add a typed postfix template support.  I suggest you to install the PsiViewer plugin to analyse the different expression types in IDEA.
