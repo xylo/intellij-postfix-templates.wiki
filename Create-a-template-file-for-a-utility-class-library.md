@@ -1,0 +1,2 @@
+If you utility class or library is small then it's probably the fastest solution to write the templates file by hand.
+In the other case I suggest you to try this tool: [Custom Postfix Template Generator](https://github.com/xylo/intellij-postfix-templates-generator/).
