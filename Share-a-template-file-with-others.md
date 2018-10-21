@@ -1,0 +1,4 @@
+There are different options to share your template file with other people:
+* You can upload it to a server and share the URL with your friends, who can add your template file via the settings dialog of the Custom Postfix Templates plugin.
+* You can upload it to a server and share your templates with the public by forking this repository, patching the file [webTemplateFiles.yaml](https://github.com/xylo/intellij-postfix-templates/blob/master/templates/webTemplateFiles.yaml), and creating a pull request.
+* You can upload it to a server and share your templates with the public by forking this repository, adding your file somewhere in the `templates/` directory, patching the file [webTemplateFiles.yaml](https://github.com/xylo/intellij-postfix-templates/blob/master/templates/webTemplateFiles.yaml), and creating a pull request.
