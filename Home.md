@@ -4,4 +4,5 @@ This wiki explains the different web template files that can be selected/activat
 
 Moreover the wiki contains some guides:
 * [[Create a template file for a utility class/library]]
+* [[Share a template file with others]]
 * [[Add new language support]]
