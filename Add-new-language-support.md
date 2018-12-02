@@ -1,6 +1,8 @@
 To add support for a new language you have to do the following steps:
 * Check out the plugin
-* Set up IDEA to be able to compile and to start the plugin
+* Open the project in IDEA and install the following IDEA plugins:
+  * TODO
+* run the plugin project in IDEA once to test if the configuration works fine
 * Create the necessary folders and files for the new language (in the following I use the variables `$languageId` and `$language` as placeholders in path names and file names, whereas `$language` denotes the real name, e.g. `SQL`, and `$languageId` denotes just an ID for the language (usually the lower case variant), e.g. `sql`):
   * create the folder `src/de/endrullis/idea/postfixtemplates/languages/$languageId`
   * copy all classes from `src/de/endrullis/idea/postfixtemplates/languages/javascript` to `src/de/endrullis/idea/postfixtemplates/languages/$languageId` by replacing each JavaScript occurrence by your language name or camel case language name (e.g. `Sql`)
