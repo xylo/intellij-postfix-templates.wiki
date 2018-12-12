@@ -3,8 +3,6 @@ To add support for a new language you have to do the following steps:
 * Install the following IDEA plugins:
   * PsiViewer
   * Lombok
-  * Scala
-  * 
 * Open the project in IDEA and go to the project settings
   * Set up the project SDK (must be an Intellij Platform Plugin SDK, i.e. your Intellij installation directory)
   * Click on "Edit" beside the selected project SDK and add the following jar files to the classpath:
