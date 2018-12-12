@@ -6,8 +6,8 @@ To add support for a new language you have to do the following steps:
 * Open this project in IDEA and go to the project settings
   * Set up the project SDK (must be an Intellij Platform Plugin SDK, i.e. your Intellij installation directory)
   * The Intellij Platform Plugin SDK should use a JDK 8
-* you have now two option:
-  * FAST WAY (disable support for all unnecessary languages):
+* now you have two options:
+  * SHORT WAY (disable support for all unnecessary languages):
     * Open **File → Settings** and go to **Build, Execution, Deployment → Compiler → Excluded**
     * Exclude all sub directories of `src/de/endrullis/idea/postfixtemplates/languages/` except `java`
     * Open the file `plugin.xml` and go to the line
@@ -15,14 +15,29 @@ To add support for a new language you have to do the following steps:
       `<codeInsight.template.postfixTemplateProvider language="JavaScript"`
 
       and comment out all `postfixTemplateProvider` for languages other than `Java`.
-  * SLOW WAY (set up the full environment):
+  * LONG WAY (set up the full environment):
     * Install the following IDEA plugins:
       * Scala
       * Dart
       * Python
       * PHP
       * Rust
-    * Open the project settings ...
+    * Close IDEA
+    * Open the file `$HOME/.IntelliJIdea2018.3/config/options/jdk.table` and search for the Intellij Platform SDK you are using (e.g. "IntelliJ IDEA IU-183.4588.61")
+    * Locate the classpath tag and the root child tag and append the following lines inside the root tag:
+
+            <root url="jar://$APPLICATION_HOME_DIR$/plugins/JavaScriptLanguage/lib/javascript-openapi.jar!/" type="simple" />
+            <root url="jar://$APPLICATION_HOME_DIR$/plugins/JavaScriptLanguage/lib/JavaScriptLanguage.jar!/" type="simple" />
+            <root url="jar://$APPLICATION_HOME_DIR$/plugins/Kotlin/lib/kotlin-plugin.jar!/" type="simple" />
+            <root url="jar://$APPLICATION_HOME_DIR$/plugins/Groovy/lib/Groovy.jar!/" type="simple" />
+            <root url="jar://$APPLICATION_PLUGINS_DIR$/php/lib/php-openapi.jar!/" type="simple" />
+            <root url="jar://$APPLICATION_PLUGINS_DIR$/python/lib/python.jar!/" type="simple" />
+            <root url="jar://$APPLICATION_PLUGINS_DIR$/intellij-rust/lib/intellij-rust-0.2.0.2112-183.jar!/" type="simple" />
+            <root url="jar://$APPLICATION_PLUGINS_DIR$/Dart/lib/Dart.jar!/" type="simple" />
+            <root url="jar://$APPLICATION_PLUGINS_DIR$/Scala/lib/scalaUltimate.jar!/" type="simple" />
+            <root url="jar://$APPLICATION_PLUGINS_DIR$/Scala/lib/scala-library.jar!/" type="simple" />
+
+    * Start IDEA again
 * run the plugin project in IDEA once to test if the configuration works fine
 * Create the necessary folders and files for the new language (in the following I use the variables `$languageId` and `$language` as placeholders in path names and file names, whereas `$language` denotes the real name, e.g. `SQL`, and `$languageId` denotes just an ID for the language (usually the lower case variant), e.g. `sql`):
   * create the folder `src/de/endrullis/idea/postfixtemplates/languages/$languageId`
