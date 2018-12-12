@@ -10,8 +10,19 @@ To add support for a new language you have to do the following steps:
   * FAST WAY (disable support for all unnecessary languages):
     * Open **File → Settings** and go to **Build, Execution, Deployment → Compiler → Excluded**
     * Exclude all sub directories of `src/de/endrullis/idea/postfixtemplates/languages/` except `java`
+    * Open the file `plugin.xml` and go to the line
+
+      `<codeInsight.template.postfixTemplateProvider language="JavaScript"`
+
+      and comment out all `postfixTemplateProvider` for languages other than `Java`.
   * SLOW WAY (set up the full environment):
-    * Cli
+    * Install the following IDEA plugins:
+      * Scala
+      * Dart
+      * Python
+      * PHP
+      * Rust
+    * Open the project settings ...
 * run the plugin project in IDEA once to test if the configuration works fine
 * Create the necessary folders and files for the new language (in the following I use the variables `$languageId` and `$language` as placeholders in path names and file names, whereas `$language` denotes the real name, e.g. `SQL`, and `$languageId` denotes just an ID for the language (usually the lower case variant), e.g. `sql`):
   * create the folder `src/de/endrullis/idea/postfixtemplates/languages/$languageId`
