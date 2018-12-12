@@ -1,7 +1,14 @@
 To add support for a new language you have to do the following steps:
 * Check out the plugin
-* Open the project in IDEA and install the following IDEA plugins:
-  * TODO
+* Install the following IDEA plugins:
+  * PsiViewer
+  * Lombok
+  * Scala
+  * 
+* Open the project in IDEA and go to the project settings
+  * Set up the project SDK (must be an Intellij Platform Plugin SDK, i.e. your Intellij installation directory)
+  * Click on "Edit" beside the selected project SDK and add the following jar files to the classpath:
+    * 
 * run the plugin project in IDEA once to test if the configuration works fine
 * Create the necessary folders and files for the new language (in the following I use the variables `$languageId` and `$language` as placeholders in path names and file names, whereas `$language` denotes the real name, e.g. `SQL`, and `$languageId` denotes just an ID for the language (usually the lower case variant), e.g. `sql`):
   * create the folder `src/de/endrullis/idea/postfixtemplates/languages/$languageId`
