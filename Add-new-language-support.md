@@ -5,7 +5,7 @@ To add support for a new language you have to do the following steps:
   * Lombok
 * Open this project in IDEA and go to the project settings
   * Set up the project SDK (must be an Intellij Platform Plugin SDK, i.e. your Intellij installation directory)
-  * The Intellij Platform Plugin SDK should use a JDK <= 9
+  * The Intellij Platform Plugin SDK should use a JDK 8
 * you have now two option:
   * FAST WAY (disable support for all unnecessary languages):
     * Open **File → Settings** and go to **Build, Execution, Deployment → Compiler → Excluded**
