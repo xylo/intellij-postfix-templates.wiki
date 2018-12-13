@@ -23,7 +23,7 @@ To add support for a new language you have to do the following steps:
       * PHP
       * Rust
     * Close IDEA
-    * Open the file `$HOME/.IntelliJIdea2018.3/config/options/jdk.table` and search for the Intellij Platform SDK you are using (e.g. "IntelliJ IDEA IU-183.4588.61")
+    * Open the file `$HOME/.IntelliJIdea2018.3/config/options/jdk.table` (path might be different for you depending on your OS and your IDEA version, see [here](https://intellij-support.jetbrains.com/hc/en-us/articles/206544519-Directories-used-by-the-IDE-to-store-settings-caches-plugins-and-logs)) and search for the Intellij Platform SDK you are using (e.g. "IntelliJ IDEA IU-183.4588.61")
     * Locate the classpath tag and the root child tag and append the following lines inside the root tag:
 
             <root url="jar://$APPLICATION_HOME_DIR$/plugins/JavaScriptLanguage/lib/javascript-openapi.jar!/" type="simple" />
