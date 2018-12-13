@@ -39,7 +39,10 @@ To add support for a new language you have to do the following steps:
             <root url="jar://$APPLICATION_PLUGINS_DIR$/Scala/lib/scala-library.jar!/" type="simple" />
 
     * Save the file and start IDEA again
-* run the plugin project in IDEA once to test if the configuration works fine
+* Press the compile button two times (first compilation will fail)
+* Create a new run configuration (*Plugin*) and name it for instance *Plugin*
+* Run the plugin project in IDEA to test if the configuration works fine
+  * Make sure that the postfix completion works (IDEA must be restarted after the web templates have been enabled for the first time)
 * Create the necessary folders and files for the new language (in the following I use the variables `$languageId` and `$language` as placeholders in path names and file names, whereas `$language` denotes the real name, e.g. `SQL`, and `$languageId` denotes just an ID for the language (usually the lower case variant), e.g. `sql`):
   * create the folder `src/de/endrullis/idea/postfixtemplates/languages/$languageId`
   * copy all classes from `src/de/endrullis/idea/postfixtemplates/languages/javascript` to `src/de/endrullis/idea/postfixtemplates/languages/$languageId` by replacing each JavaScript occurrence by your language name or camel case language name (e.g. `Sql`)
