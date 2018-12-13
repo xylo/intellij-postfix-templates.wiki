@@ -4,7 +4,7 @@ To add support for a new language you have to do the following steps:
   * PsiViewer
   * Lombok
 * Open this project in IDEA and go to the project settings
-  * Set up the project SDK (must be an Intellij Platform Plugin SDK, i.e. your Intellij installation directory)
+  * Set up the project SDK according to [this site](http://www.jetbrains.org/intellij/sdk/docs/basics/getting_started/setting_up_environment.html#configuring-intellij-platform-sdk)
   * The Intellij Platform Plugin SDK should use a JDK 8
 * now you have two options:
   * SHORT WAY (disable support for all unnecessary languages):
