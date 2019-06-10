@@ -3,6 +3,7 @@ This file contains templates related to I/O operations (e.g. file system, stream
 Conversation templates applicable to `Strings`:
 * `.toFile` - convert file path (`String`) to `File`
 * `.toURL` - convert URL (`String`) to `URL`
+* `.toURI` - convert URI (`String`) to `URI`
 
 Templates for different types of resources:
 * `.lines` - get lines (content) of `File`, Path`, `InputStream`, or `URL`
