@@ -2,6 +2,7 @@ This wiki explains the different web template files that can be selected/activat
 * [[Java Postfix Web Templates]]
 * [[Scala Postfix Web Templates]]
 * [[PHP Postfix Web Templates]]
+* [[Go Postfix Web Templates]]
 
 Moreover the wiki contains some guides:
 * [[Create a template file for a utility class/library]]
