@@ -1,4 +1,4 @@
-The plugin comes with the following web template files:
+The plugin comes with the following Java web template files:
 * [cassiuscai.commons-lang.date](https://github.com/cassiuscai/postfix-templates/blob/master/documents/commons-lang.date.md)
 * [cassiuscai.assertj-core](https://github.com/cassiuscai/postfix-templates/blob/master/README.md#assertj-core)
 * [cassiuscai.mockito](https://github.com/cassiuscai/postfix-templates/blob/master/README.md#mockito)
