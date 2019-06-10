@@ -1,0 +1,3 @@
+This template file contains context sensitive templates for arrays, e.g. `.chop`, `.md5`, `.print`, `.len`, ...
+
+See [PHP array functions](https://php.net/manual/en/ref.strings.php) for the full list of templates.
