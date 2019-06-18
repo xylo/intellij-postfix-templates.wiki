@@ -1,8 +1,14 @@
 To add support for a new language you have to do the following steps:
-* Check out the source code of this plugin
-* Open IDEA and install the following IDEA plugins:
+* Check out the source code of this plugin and try to compile it via
+
+  `./gradlew buildPlugin`
+
+* Open the project in IDEA and install the following IDEA plugins:
   * PsiViewer
   * Lombok
+
+* TODO: next steps are outdated and need some revision
+
 * Open this project in IDEA and go to the project settings
   * Set up the project SDK according to [this site](http://www.jetbrains.org/intellij/sdk/docs/basics/getting_started/setting_up_environment.html#configuring-intellij-platform-sdk) (you can skip all steps after *Select 1.8 as the default Java SDK*)
   * The Intellij Platform Plugin SDK should use a JDK 8
