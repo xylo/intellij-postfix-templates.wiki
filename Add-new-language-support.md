@@ -1,3 +1,5 @@
+## Set up IDEA
+
 To add support for a new language you have to do the following steps:
 * Check out the source code of this plugin and try to compile it via
 
@@ -10,9 +12,12 @@ To add support for a new language you have to do the following steps:
 
 * Open this project in IDEA
 * Press the compile button two times (first compilation will fail)
-* Create a new run configuration (*Plugin*) and name it for instance *Plugin*
-* Run the plugin project in IDEA to test if the configuration works fine
-  * Make sure that the postfix completion works (IDEA must be restarted after the web templates have been enabled for the first time)
+* Run `./gradlew runIde` on console or use the gradle menu for that (Tasks->Intellij->runIde)
+  * a new IDEA instance will start with the plugin installed
+  * Make sure that the postfix completion works
+
+## Add support for a new language
+
 * Create the necessary folders and files for the new language (in the following I use the variables `$languageId` and `$language` as placeholders in path names and file names, whereas `$language` denotes the real name, e.g. `SQL`, and `$languageId` denotes just an ID for the language (usually the lower case variant), e.g. `sql`):
   * create the folder `src/de/endrullis/idea/postfixtemplates/languages/$languageId`
   * copy all classes from `src/de/endrullis/idea/postfixtemplates/languages/javascript` to `src/de/endrullis/idea/postfixtemplates/languages/$languageId` by replacing each JavaScript occurrence by your language name or camel case language name (e.g. `Sql`)
