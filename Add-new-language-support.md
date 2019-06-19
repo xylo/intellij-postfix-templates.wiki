@@ -3,48 +3,12 @@ To add support for a new language you have to do the following steps:
 
   `./gradlew buildPlugin`
 
-* Open the project in IDEA and install the following IDEA plugins:
+* Install the following IDEA plugins:
   * PsiViewer
   * Lombok
+  * Plugin DevKit
 
-* TODO: next steps are outdated and need some revision
-
-* Open this project in IDEA and go to the project settings
-  * Set up the project SDK according to [this site](http://www.jetbrains.org/intellij/sdk/docs/basics/getting_started/setting_up_environment.html#configuring-intellij-platform-sdk) (you can skip all steps after *Select 1.8 as the default Java SDK*)
-  * The Intellij Platform Plugin SDK should use a JDK 8
-* now you have two options:
-  * SHORT WAY (disable support for all unnecessary languages):
-    * Open **File → Settings** and go to **Build, Execution, Deployment → Compiler → Excluded**
-    * Exclude all sub directories of `src/de/endrullis/idea/postfixtemplates/languages/` except `java`
-    * Open the file `plugin.xml` and go to the line
-
-      `<codeInsight.template.postfixTemplateProvider language="JavaScript"`
-
-      and comment out all `postfixTemplateProvider` for languages other than `Java`.
-  * LONG WAY (set up the full environment):
-    * Install the following IDEA plugins:
-      * Scala
-      * Dart
-      * Python
-      * PHP
-      * Rust
-    * Close IDEA
-    * Open the file `$HOME/.IntelliJIdea2018.3/config/options/jdk.table` (path might be different for you depending on your OS and your IDEA version, see [here](https://intellij-support.jetbrains.com/hc/en-us/articles/206544519-Directories-used-by-the-IDE-to-store-settings-caches-plugins-and-logs))
-    * in this file search for the Intellij Platform SDK you are using (e.g. *IntelliJ IDEA IU-183.4588.61*)
-    * Locate the classpath tag and the root child tag and append the following lines inside the root tag:
-
-            <root url="jar://$APPLICATION_HOME_DIR$/plugins/JavaScriptLanguage/lib/javascript-openapi.jar!/" type="simple" />
-            <root url="jar://$APPLICATION_HOME_DIR$/plugins/JavaScriptLanguage/lib/JavaScriptLanguage.jar!/" type="simple" />
-            <root url="jar://$APPLICATION_HOME_DIR$/plugins/Kotlin/lib/kotlin-plugin.jar!/" type="simple" />
-            <root url="jar://$APPLICATION_HOME_DIR$/plugins/Groovy/lib/Groovy.jar!/" type="simple" />
-            <root url="jar://$APPLICATION_PLUGINS_DIR$/php/lib/php-openapi.jar!/" type="simple" />
-            <root url="jar://$APPLICATION_PLUGINS_DIR$/python/lib/python.jar!/" type="simple" />
-            <root url="jar://$APPLICATION_PLUGINS_DIR$/intellij-rust/lib/intellij-rust-0.2.0.2112-183.jar!/" type="simple" />
-            <root url="jar://$APPLICATION_PLUGINS_DIR$/Dart/lib/Dart.jar!/" type="simple" />
-            <root url="jar://$APPLICATION_PLUGINS_DIR$/Scala/lib/scalaUltimate.jar!/" type="simple" />
-            <root url="jar://$APPLICATION_PLUGINS_DIR$/Scala/lib/scala-library.jar!/" type="simple" />
-
-    * Save the file and start IDEA again
+* Open this project in IDEA
 * Press the compile button two times (first compilation will fail)
 * Create a new run configuration (*Plugin*) and name it for instance *Plugin*
 * Run the plugin project in IDEA to test if the configuration works fine
